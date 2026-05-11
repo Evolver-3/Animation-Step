@@ -40,6 +40,7 @@
 
 import React, {useState} from 'react'
 import {motion} from 'motion/react'
+import Bod from '../../components/Bod'
 
 const navLinks=["1","2","3","4","5"]
 
@@ -47,9 +48,9 @@ const NavClick = () => {
   const [activeIdx,setActiveIdx]=useState(0)
 
   return (
-    <div className='w-full h-full items-center flex justify-center'>
-      <div className='flex items-center gap-4 bg-neutral-500 p-3 rounded-full'>
-
+    
+    <Bod>
+      <div className='flex items-center gap-4 bg-neutral-500 p-3 rounded-full px-1'>
         {navLinks.map((item,i)=>(
           <button
           key={i}
@@ -74,10 +75,8 @@ const NavClick = () => {
             
           </button>
         ))}
-         
       </div>
-
-    </div>
+    </Bod>
   )
 }
 
