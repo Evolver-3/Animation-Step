@@ -8,27 +8,34 @@
   --background:white;
   --foreground:black;
   --btnbg:var(--color-yellow-50);
+  --svgcolor:var(--color-yellow-500);
 }
 
 .dark{
   --background:black;
   --foreground:white;
   --btnbg:var(--color-neutral-400);
+  --svgcolor:var(--color-gray-600);
 }
 
 @theme inline{
   --color-background:var(--background);
   --color-foreground:var(--foreground);
   --color-btnbg:var(--btnbg);
+  --color-svgcolor:var(--svgcolor);
 }
 
 /* DarkBtn */
 
 .darkbtn-main{
-  @apply w-16 h-8 rounded-full bg-linear-to-b from-rose-200 to-rose-200 via-rose-300 relative ring-2 ring-rose-100 shadow-[inset_-1px_1px_1px_.1px_var(--color-rose-300),-1px_1px_1px_.1px_var(--color-neutral-300)]
+  @apply w-16 h-8 rounded-full bg-linear-to-b from-rose-200 to-rose-200 via-rose-300 relative ring-2 ring-rose-100 shadow-[inset_-1px_1px_1px_.1px_var(--color-rose-300),-1px_1px_1px_1px_var(--color-neutral-400)]
 }
 
 .main-btn{
   @apply absolute size-8 rounded-full inset-0 flex items-center justify-center shadow-[inset_0px_0px_30px_2px_var(--color-btnbg)] border border-rose-200
 }
 
+svg path {
+  transform-box:fill-box;
+  transform-origin:center;
+}

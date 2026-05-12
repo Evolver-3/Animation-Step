@@ -37,7 +37,7 @@ const DarkBtn = () => {
         xmlns="http://www.w3.org/2000/svg" 
         viewBox="0 0 24 24"
         fill="currentColor"
-        className="size-[18px] text-svgcolor"
+        className="size-4.5 text-svgcolor"
         >
 
           <motion.path 
