@@ -9,6 +9,10 @@
   --foreground:black;
   --btnbg:var(--color-yellow-50);
   --svgcolor:var(--color-yellow-500);
+
+  --leftcolor:var(--color-neutral-100);
+  --tabcolor:var(--color-neutral-600);
+  --circlecolor:var(--color-neutral-50);
 }
 
 .dark{
@@ -16,6 +20,10 @@
   --foreground:white;
   --btnbg:var(--color-neutral-400);
   --svgcolor:var(--color-gray-600);
+
+  --leftcolor:var(--color-neutral-900);
+  --tabcolor:var(--color-neutral-100);
+  --circlecolor:var(--color-neutral-700);
 }
 
 @theme inline{
@@ -23,6 +31,21 @@
   --color-foreground:var(--foreground);
   --color-btnbg:var(--btnbg);
   --color-svgcolor:var(--svgcolor);
+
+  --color-leftcolor:var(--leftcolor);
+  --color-tabcolor:var(--tabcolor);
+  --color-circlecolor:var(--circlecolor);
+
+
+  --shadow-soft: 0 4px 10px rgba(0, 0, 0, 0.15);
+  --shadow-strong: 0 1px 4px oklch(44.6% 0.043 257.281);
+  --shadow-glow: 0 5px 20px oklch(37.3% 0.034 259.733);
+  --shadow-weird:0px 4px 20px 0px rgba(15,12,12,0.08),0px 8px 12px -4px rgba(15,12,12,0.10),0px 0px 2px 0px rgba(15,12,12,0.10),0px 1px 2px 0px rgba(15,12,12,0.10);
+
+
+  --shadow-finta:0px 8px 12px -4px rgba(15,12,12,0.08),
+  0px 0px 2px 0px rgba(15,12,12,0.10),
+  0px 1px 2px 0px rgba(15,12,12,0.10);
 }
 
 /* DarkBtn */
