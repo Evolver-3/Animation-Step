@@ -24,7 +24,7 @@ const data=[
     id:4,
     color:'var(--color-yellow-200)',
     text:'This is not a blue color!!',
-    headings:"Absolute Yellow"
+    headings:"Absolute Yellow" 
   }
 ]
 
